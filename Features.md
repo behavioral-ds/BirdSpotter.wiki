@@ -1,7 +1,7 @@
 We engineer three classes of features; classic features, semantic features, and topic-based features. 
 
-### Classic Features
-The classic features are largely derived from `botornot` with the exception of a few features which are not easily available through the Twitter API. We list and describe thoroughly the features below:
+### Twitter User Features
+The twitter user features are largely derived from `botornot` with the exception of a few features which are not easily available through the Twitter API. We list and describe thoroughly the features below:
 
 #### Text derived features
 For each of the following text features we derive of numerical features (refer to the function `getTextFeatures` in `birdspotter/utils.py`):
@@ -39,7 +39,7 @@ These features are not based on text [^3]:
 - __listed_count__ (the number of public lists of which the user is a member)
 - __friends_count__ (the number of users this user is following)
 - __verified__ (a boolean denoting if this user has an account verified by Twitter)
-- __ff_ratio__ (the ration of followees to followers of the user)
+- __ff_ratio__ (the ratio of followees to followers of the user)
 - __years_on_twitter__ (the number of users the users account has been on twitter)
 - __statuses_rate__ (the average number of tweets per year for all of time)
 - __tweets_to_followers__ (the ratio of tweets authored for all of time, to the number of followers)
