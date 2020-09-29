@@ -5,29 +5,29 @@ The classic features are largely derived from `botornot` with the exception of a
 
 #### Text derived features
 For each of the following text features we derive of numerical features (refer to the function `getTextFeatures` in `birdspotter/utils.py`):
-    - __name__ (The user's name)
-    - __location__ (The location of the user, as set by the user)
-    - __description__ (the description of the user, as set by the user)
-    - __status_text__ (the tweet text, where a tweet can be a tweet or retweet)[^1] 
+*  __name__ (The user's name)
+*  __location__ (The location of the user, as set by the user)
+*  __description__ (the description of the user, as set by the user)
+*  __status_text__ (the tweet text, where a tweet can be a tweet or retweet)[^1] 
 
 The numerical features derived are for each text feature __{text}__:
-    - __{text}_n_chars__ (the number of characters in the text)
-    - __{text}_n_commas__ (the number of commas in the text)
-    - __{text}_n_digits__ (the number of numerical digits in the text)
-    - __{text}_n_exclaims__ (the number of exclaimation points (!) in the text)
-    - __{text}_n_extraspace__ (the number of extra space in the text)
-    - __{text}_n_hashtags__ (the number hashtags in the text)
-    - __{text}_n_lowers__ (the number of lower case characters in the text)
-    - __{text}_n_mentions__ (the number of @mentions in the text)
-    - __{text}_n_periods__ (the number of full stops in the text)
-    - __{text}_n_urls__ (the number of urls in the text)[^2] 
-    - __{text}_n_words__ (the number of punctuation delimitted words in the text)
-    - __{text}_n_caps__ (the number of upper case characters in the text)
-    - __{text}_n_nonasciis__ (the number of non-asciis characters in the text)
-    - __{text}_n_puncts__ (the number of punctuation characters in the text)
-    - __{text}_n_charsperword__ (the average number of characters per word in the text)
-    - __{text}_n_lowersp__ (the lower-case characters as a fraction of all characters in the text)
-    - __{text}_n_capsp__ (the upper-case characters as a fraction of all characters in the text)
+* __{text}_n_chars__ (the number of characters in the text)
+* __{text}_n_commas__ (the number of commas in the text)
+* __{text}_n_digits__ (the number of numerical digits in the text)
+* __{text}_n_exclaims__ (the number of exclaimation points (!) in the text)
+* __{text}_n_extraspace__ (the number of extra space in the text)
+* __{text}_n_hashtags__ (the number hashtags in the text)
+* __{text}_n_lowers__ (the number of lower case characters in the text)
+* __{text}_n_mentions__ (the number of @mentions in the text)
+* __{text}_n_periods__ (the number of full stops in the text)
+* __{text}_n_urls__ (the number of urls in the text)[^2] 
+* __{text}_n_words__ (the number of punctuation delimitted words in the text)
+* __{text}_n_caps__ (the number of upper case characters in the text)
+* __{text}_n_nonasciis__ (the number of non-asciis characters in the text)
+* __{text}_n_puncts__ (the number of punctuation characters in the text)
+* __{text}_n_charsperword__ (the average number of characters per word in the text)
+* __{text}_n_lowersp__ (the lower-case characters as a fraction of all characters in the text)
+* __{text}_n_capsp__ (the upper-case characters as a fraction of all characters in the text)
 
 [^1]: The numerical features are averaged across all tweets for a user
 [^2]: The __name__ text doesn't include __name_n_urls__
