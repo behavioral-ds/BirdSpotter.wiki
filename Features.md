@@ -30,6 +30,7 @@ The numerical features derived are for each text feature __{text}__:
 * __{text}_n_capsp__ (the upper-case characters as a fraction of all characters in the text)
 
 [^1]: The numerical features are averaged across all tweets for a user
+
 [^2]: The __name__ text doesn't include __name_n_urls__
 
 #### Non-text derived features
